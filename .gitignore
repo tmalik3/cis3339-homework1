@@ -1,0 +1,4 @@
+node_modules/
+frontend/dist/
+.DS_Store
+# NOTE: backend/.env is intentionally NOT ignored (required by the assignment).
